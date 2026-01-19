@@ -1,0 +1,50 @@
+/* MedAnnotate Configuration */
+{
+  "app": {
+    "name": "MedAnnotate",
+    "version": "1.0.0",
+    "description": "Automated Medical Image Annotation Tool"
+  },
+  "server": {
+    "port": 8000,
+    "host": "localhost",
+    "ssl": false
+  },
+  "upload": {
+    "maxFileSize": 10485760,
+    "allowedMimeTypes": [
+      "image/png",
+      "image/jpeg",
+      "image/gif",
+      "image/tiff",
+      "application/dicom"
+    ],
+    "uploadDirectory": "assets/uploads"
+  },
+  "ai": {
+    "enabled": true,
+    "defaultModel": "v1",
+    "timeout": 30000,
+    "confidenceThreshold": 0.85
+  },
+  "security": {
+    "hipaaCompliant": true,
+    "encryption": "AES-256",
+    "dataRetention": 90,
+    "allowCors": true
+  },
+  "features": {
+    "annotations": true,
+    "aiAnnotation": true,
+    "collaboration": true,
+    "analytics": true,
+    "export": true,
+    "import": true
+  },
+  "ui": {
+    "theme": "light",
+    "language": "en",
+    "defaultCanvasWidth": 800,
+    "defaultCanvasHeight": 600
+  }
+}

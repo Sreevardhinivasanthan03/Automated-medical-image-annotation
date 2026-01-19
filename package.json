@@ -1,0 +1,30 @@
+{
+  "name": "medannotate",
+  "version": "1.0.0",
+  "description": "Automated Medical Image Annotation Tool",
+  "type": "module",
+  "main": "index.html",
+  "scripts": {
+    "start": "python server.py",
+    "serve": "http-server -p 8000",
+    "dev": "http-server -p 8000 -c-1"
+  },
+  "keywords": [
+    "medical",
+    "annotation",
+    "imaging",
+    "ai",
+    "healthcare"
+  ],
+  "author": "MedAnnotate Team",
+  "license": "Proprietary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/medannotate/tool"
+  },
+  "bugs": {
+    "url": "https://github.com/medannotate/tool/issues",
+    "email": "support@medannotate.com"
+  },
+  "homepage": "https://medannotate.com"
+}

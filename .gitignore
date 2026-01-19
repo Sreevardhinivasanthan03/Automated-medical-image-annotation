@@ -1,0 +1,63 @@
+# MedAnnotate .gitignore
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.Python
+env/
+venv/
+
+# Uploaded files and cache
+assets/uploads/*
+!assets/uploads/.gitkeep
+.cache/
+*.cache
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+temp/
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+out/
+
+# IDE
+*.iml
+.classpath
+.project
+.settings/
+
+# Git
+.git/
+.gitmodules
